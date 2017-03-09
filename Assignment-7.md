@@ -30,7 +30,7 @@ Login Page
 ![](https://github.com/msirisha127/Assignment-7/blob/master/Documentation/Screenshots/Login%20Mobile.PNG)
 
 
-Register Page
+Registration Page
 ![](https://github.com/msirisha127/Assignment-7/blob/master/Documentation/Screenshots/Register%20Mobile.PNG)
 
 
